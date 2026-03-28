@@ -42,8 +42,3 @@ smgd/
     └── loss.py      # Loss functions
 
 ```
-
-## Dataset Availability
-
-We have uploaded the complete SRPBS dataset (comprising both structural and functional data) to a new, unpublished Zenodo repository. This repository does not have a DOI and excludes all author and institutional information to ensure compliance with anonymity rules. The link is as follows:[zenodo](https://zenodo.org/records/19283220?preview=1&token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6Ijc1OTY5MmNmLWE3ZmYtNDE1YS1hMWIyLTBjNjMyZWIzZjI2MiIsImRhdGEiOnt9LCJyYW5kb20iOiI5YTQ2ZmQ3MjNhYjU2ZGJlYmVhMjFmMTFmZGY4OWJmZiJ9.uAV2qd6pFGB-4zslnFWBQRWp5bCjsUYQy9WrkuK0tmmyFjpvzdtoNlx5AI63QlCTSo_buhcK2i-DlMG4W-CmdA)
-
